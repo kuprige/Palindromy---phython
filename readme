@@ -1,0 +1,13 @@
+# Palindromy – Python
+
+Projekt zawiera funkcję `is_palindrome`, która sprawdza, czy podany tekst jest palindromem.
+
+## Funkcja
+
+Argumenty:
+    text (str): Tekst do sprawdzenia.
+
+Zwraca:
+    bool: True, jeśli tekst jest palindromem, w przeciwnym razie False.
+"""
+return text == text[::-1] 
